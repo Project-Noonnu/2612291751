@@ -1,0 +1,9 @@
+Copyright (c) 2026, The Seoul Display Type Project Authors
+제작자 김가현 (Gahyeon Kim)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at: https://openfontlicense.org
+
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007 (전문 동봉)
+
+[START.txt] 개인·상업 작업에서 사용할 수 있습니다. 파일의 수정·재배포와 사용 조건은 동봉한 OFL.txt를 확인하세요.
